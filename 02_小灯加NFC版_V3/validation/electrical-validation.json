@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "minimum_circuit_clearance_mm": 0.27469084902627167,
+  "closest_nets": [
+    "GND",
+    "LED_5V",
+    0
+  ],
+  "minimum_body_clearance_mm": 1.3249999999999993,
+  "net_connected_groups": {
+    "LED_3V3": 1,
+    "NC_U1_5": 1,
+    "NC_U1_11": 1,
+    "NC_U1_4": 1,
+    "NC_U1_6": 1,
+    "PIXEL_7": 1,
+    "LED_DIN": 1,
+    "3V3": 1,
+    "GND": 1,
+    "LED_5V": 1,
+    "NC_U1_7": 1,
+    "BTN_MODE": 1,
+    "NC_U1_8": 1,
+    "NC_U1_10": 1,
+    "BTN_NEXT": 1,
+    "NC_D8_OUT": 1,
+    "LED_BUFFER": 1,
+    "PIXEL_5": 1,
+    "NC_U1_9": 1,
+    "PIXEL_1": 1,
+    "PIXEL_4": 1,
+    "PIXEL_6": 1,
+    "PIXEL_3": 1,
+    "VBUS": 1,
+    "PIXEL_2": 1
+  },
+  "problems": [],
+  "parts": 28,
+  "pads": 91,
+  "vias": 36,
+  "tracks": 115,
+  "hardware_tested": false
+}

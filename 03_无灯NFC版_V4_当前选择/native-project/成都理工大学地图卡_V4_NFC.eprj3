@@ -1,0 +1,65 @@
+{
+  "name": "成都理工大学地图卡 V4 NFC无灯版",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-20 19:44:35",
+  "updated_at": "2026-12-20 19:44:35",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "V4 passive NFC souvenir map; no LEDs, controller, USB, switches or soldered components",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "a7e21654c4094d23",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {},
+    "schematics": {},
+    "sheets": {},
+    "pcbs": {
+      "a7e21654c4094d23": {
+        "uuid": "a7e21654c4094d23",
+        "title": "CDUT-NFC-V4",
+        "board": "",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797770000000",
+        "updateTime": 1797770000000
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "a7e21654c4094d23",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

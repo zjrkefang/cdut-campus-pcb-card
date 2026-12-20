@@ -1,0 +1,29 @@
+﻿Designator,Center X (mm),Center Y (mm),Rotation deg CCW,Layer,Value,Convention
+U1,85.5000,12.0000,0,Top,Seeed XIAO RP2040,Board bottom-left origin; vendor rotation review required
+D1,15.4600,27.5000,0,Top,WS2812B-MINI-V6,Board bottom-left origin; vendor rotation review required
+C1,15.4600,23.8000,0,Top,100nF 16V X7R,Board bottom-left origin; vendor rotation review required
+D2,23.4400,31.6400,0,Top,WS2812B-MINI-V6,Board bottom-left origin; vendor rotation review required
+C2,23.4400,27.9400,0,Top,100nF 16V X7R,Board bottom-left origin; vendor rotation review required
+D3,18.8800,40.1000,0,Top,WS2812B-MINI-V6,Board bottom-left origin; vendor rotation review required
+C3,18.8800,36.4000,0,Top,100nF 16V X7R,Board bottom-left origin; vendor rotation review required
+D4,37.2720,51.3500,0,Top,WS2812B-MINI-V6,Board bottom-left origin; vendor rotation review required
+C4,37.2720,47.6500,0,Top,100nF 16V X7R,Board bottom-left origin; vendor rotation review required
+D5,49.1280,52.7000,0,Top,WS2812B-MINI-V6,Board bottom-left origin; vendor rotation review required
+C5,49.1280,49.0000,0,Top,100nF 16V X7R,Board bottom-left origin; vendor rotation review required
+D6,53.6880,44.2400,0,Top,WS2812B-MINI-V6,Board bottom-left origin; vendor rotation review required
+C6,53.6880,40.5400,0,Top,100nF 16V X7R,Board bottom-left origin; vendor rotation review required
+D7,60.6040,43.7000,0,Top,WS2812B-MINI-V6,Board bottom-left origin; vendor rotation review required
+C7,60.6040,40.0000,0,Top,100nF 16V X7R,Board bottom-left origin; vendor rotation review required
+D8,55.6640,29.3000,0,Top,WS2812B-MINI-V6,Board bottom-left origin; vendor rotation review required
+C8,55.6640,25.6000,0,Top,100nF 16V X7R,Board bottom-left origin; vendor rotation review required
+U2,71.0000,7.0000,0,Top,SN74AHCT1G125DBVR,Board bottom-left origin; vendor rotation review required
+R1,69.0000,3.0000,0,Top,330R 1%,Board bottom-left origin; vendor rotation review required
+R2,73.0000,3.0000,0,Top,100k 1%,Board bottom-left origin; vendor rotation review required
+R3,45.0000,10.0000,0,Top,10k 1%,Board bottom-left origin; vendor rotation review required
+R4,64.8000,3.8000,0,Top,10k 1%,Board bottom-left origin; vendor rotation review required
+C9,72.8000,11.6000,0,Top,100nF 16V X7R,Board bottom-left origin; vendor rotation review required
+C10,55.2000,3.8000,0,Top,10uF 16V X5R,Board bottom-left origin; vendor rotation review required
+C11,7.8000,11.0000,0,Top,10uF 16V X5R,Board bottom-left origin; vendor rotation review required
+F1,60.0000,3.8000,0,Top,PTC 0.5A 1812,Board bottom-left origin; vendor rotation review required
+S1,52.0000,10.1000,0,Top,TL3342F160QG,Board bottom-left origin; vendor rotation review required
+S2,65.0000,10.1000,0,Top,TL3342F160QG,Board bottom-left origin; vendor rotation review required

@@ -1,0 +1,10 @@
+const tab=await eda.dmt_EditorControl.openDocument('60ba57fcc063f0df');
+if(!tab||!await eda.dmt_EditorControl.waitForDocumentReady(tab))throw Error('board not ready');
+const comps=await eda.pcb_PrimitiveComponent.getAll();
+const pads=await eda.pcb_PrimitivePad.getAll();
+const drc=await eda.pcb_Drc.check(true,false,true);
+const counts={components:comps.length,pads:pads.length};
+const f=await eda.pcb_ManufactureData.getGerberFile('CDUT-Night-Walk-V3');
+let s='';const a=new Uint8Array(await f.arrayBuffer());
+for(let i=0;i<a.length;i+=4096)s+=String.fromCharCode(...a.slice(i,i+4096));
+return {counts,drc,gerberBytes:f.size,gerberBase64:btoa(s)};

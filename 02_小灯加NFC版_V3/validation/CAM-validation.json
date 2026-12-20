@@ -1,0 +1,74 @@
+{
+  "parser_warnings": [
+    "D:\\GPT program bin\\平常\\CDUT_PCB_Card\\college-update\\revision-v3\\output\\gerber\\Drill_NPTH_Through.DRL:11 \"G90\": G90 header statement found after end of header",
+    "File identification returned ambiguous results. Please raise an issue on the gerbonara tracker and if possible please provide these input files for reference.",
+    "D:\\GPT program bin\\平常\\CDUT_PCB_Card\\college-update\\revision-v3\\output\\gerber\\Drill_PTH_Through.DRL:13 \"G90\": G90 header statement found after end of header",
+    "File identification returned ambiguous results. Please raise an issue on the gerbonara tracker and if possible please provide these input files for reference."
+  ],
+  "layers": {
+    "F.Cu": {
+      "objects": 975,
+      "area_mm2": 604.541802610688,
+      "difference_mm2": 0.008150142953413396,
+      "hausdorff_mm": 6.79309113606787e-05
+    },
+    "F.Mask": {
+      "objects": 536,
+      "area_mm2": 526.4235863433347,
+      "difference_mm2": 0.009168396375926405,
+      "hausdorff_mm": 7.295071175190383e-05
+    },
+    "F.SilkS": {
+      "objects": 732,
+      "area_mm2": 244.04746779579975,
+      "difference_mm2": 0.005250310523198227,
+      "hausdorff_mm": 9.976827281912654e-06
+    },
+    "F.Paste": {
+      "objects": 77,
+      "area_mm2": 118.40325560712394,
+      "difference_mm2": 0.0034217690182875467,
+      "hausdorff_mm": 6.79309113606787e-05
+    },
+    "B.Cu": {
+      "objects": 153,
+      "area_mm2": 195.28818972046494,
+      "difference_mm2": 0.004513409649793501,
+      "hausdorff_mm": 6.023844470157578e-05
+    },
+    "B.Mask": {
+      "objects": 37,
+      "area_mm2": 137.80450428803556,
+      "difference_mm2": 0.0043940213160097,
+      "hausdorff_mm": 6.358502496671875e-05
+    },
+    "B.SilkS": {
+      "objects": 276,
+      "area_mm2": 120.58351855774956,
+      "difference_mm2": 0.002440495532139696,
+      "hausdorff_mm": 7.071067811597781e-06
+    }
+  },
+  "board_size_mm": [
+    100,
+    70
+  ],
+  "F": {
+    "silk_to_opening_mm": 0.19968178075129103
+  },
+  "B": {
+    "silk_to_opening_mm": 4.140710115180275
+  },
+  "drills": {
+    "npth": [
+      {
+        "x": 4.8,
+        "y": 4.799999999999997,
+        "diameter": 3.0
+      }
+    ],
+    "pth_count": 50,
+    "all_drills_matched": true
+  },
+  "passed": true
+}

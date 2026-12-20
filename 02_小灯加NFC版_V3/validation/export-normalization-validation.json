@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "change": "Removed redundant via-only drill supplement after exact coordinate/diameter subset check",
+  "main_plated_drills": 50,
+  "removed_duplicate_drill_entries": 36,
+  "raw_sha256": "cfff80cbb592c11993b3e9633d350ce43c011d09b9da9cc459a030840a7d91fe",
+  "production_sha256": "a55b5aaaff3adf497cb72cc15bea03385ad01e6bd5e1930fca51a9960a591dfa"
+}

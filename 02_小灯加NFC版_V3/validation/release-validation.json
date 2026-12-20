@@ -1,0 +1,22 @@
+{
+  "release": "V3 functional prototype",
+  "board_mm": [
+    100,
+    70,
+    1.6
+  ],
+  "assembly_parts": 28,
+  "pads": 91,
+  "vias": 36,
+  "eda_drc_issues": 0,
+  "independent_connectivity_passed": true,
+  "cam_passed": true,
+  "firmware_host_tests_passed": true,
+  "nfc": "blank independent NTAG213 adhesive tag <=22mm; must purchase separately",
+  "hardware_tested": false,
+  "known_limits": [
+    "No physical prototype / temperature / USB current / NFC range measurement",
+    "SMT component supplier mapping and rotation require assembly-house review",
+    "Native editable PCB; labelled-net schematic PDF/SVG and netlist provided separately"
+  ]
+}

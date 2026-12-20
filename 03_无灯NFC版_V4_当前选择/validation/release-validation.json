@@ -1,0 +1,19 @@
+{
+  "release": "V4 passive NFC / no LEDs",
+  "board_mm": [
+    100,
+    70,
+    1.6
+  ],
+  "soldered_components": 0,
+  "pads": 0,
+  "vias": 0,
+  "plated_holes": 0,
+  "npth": 1,
+  "eda_drc_issues": 0,
+  "cam_passed": true,
+  "nfc_both_layers_copper_free": true,
+  "nfc_tag": "NTAG213 complete adhesive tag <=22mm, purchased separately, blank and unlocked",
+  "hardware_tested": false,
+  "prior_versions_preserved": true
+}

@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "board_mm": [
+    100,
+    70,
+    1.6
+  ],
+  "soldered_components": 0,
+  "vias": 0,
+  "plated_holes": 0,
+  "nfc": {
+    "center_front_mm": [
+      86.5,
+      50.8
+    ],
+    "tag_diameter_max_mm": 22.0,
+    "copper_free_radius_mm": 12.2
+  },
+  "layers": {
+    "F.Cu": {
+      "area_mm2": 544.3185032589143,
+      "polygons": 497
+    },
+    "F.Mask": {
+      "area_mm2": 680.0197968147338,
+      "polygons": 476
+    },
+    "F.SilkS": {
+      "area_mm2": 307.23926904335275,
+      "polygons": 247
+    },
+    "B.Cu": {
+      "area_mm2": 128.4238445022571,
+      "polygons": 8
+    },
+    "B.Mask": {
+      "area_mm2": 191.0731086955684,
+      "polygons": 8
+    },
+    "B.SilkS": {
+      "area_mm2": 120.79845989249088,
+      "polygons": 114
+    }
+  },
+  "notes": [
+    "Passive NFC tag purchased separately; no PCB antenna or NFC IC",
+    "No physical NFC reading or finished-board test performed"
+  ]
+}

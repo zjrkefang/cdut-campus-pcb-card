@@ -1,0 +1,12 @@
+const pcb='60ba57fcc063f0df';
+const tab=await eda.dmt_EditorControl.openDocument(pcb);
+if(!tab||!await eda.dmt_EditorControl.waitForDocumentReady(tab))throw Error('not ready');
+const counts={};
+for(const n of [1,2,3,4,5,6])counts[n]=(await eda.pcb_PrimitiveFill.getAll(n)).length;
+if(counts[1]<400||counts[3]<250||counts[6]<10)throw Error('Missing layer geometry '+JSON.stringify(counts));
+const drc=await eda.pcb_Drc.check(true,false,true);
+const f=await eda.pcb_ManufactureData.getGerberFile('CDUT-Campus-Card');
+if(!f||f.size<10000)throw Error('Gerber export empty');
+let s='';const a=new Uint8Array(await f.arrayBuffer());
+for(let i=0;i<a.length;i+=4096)s+=String.fromCharCode(...a.slice(i,i+4096));
+return {counts,drc,gerberBytes:f.size,gerberBase64:btoa(s)};

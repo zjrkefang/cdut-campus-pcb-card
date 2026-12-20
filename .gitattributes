@@ -1,0 +1,5 @@
+# Preserve manufacturing files and their SHA256 hashes byte for byte.
+* -text
+*.py diff
+*.js diff
+*.md diff

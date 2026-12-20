@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1660" viewBox="0 0 1800 1660"><rect width="1800" height="1660" fill="#fffdf6"/>
+<text x="35" y="42" font-size="29" fill="#233c42" font-family="Arial,SimHei,sans-serif">CDUT NIGHT WALK V3 / ELECTRICAL SCHEMATIC</text>
+<text x="35" y="75" font-size="16" fill="#233c42" font-family="Arial,SimHei,sans-serif">Same net label = electrically connected. All pin numbers are physical module/package pins. Carrier board: 100 x 70mm.</text>
+<text x="35" y="103" font-size="16" fill="#233c42" font-family="Arial,SimHei,sans-serif">U1 USB VBUS -&gt; F1 -&gt; LED_5V; 3V3 comes from XIAO onboard regulator. Blank passive NFC tag has no electrical connection.</text>
+<rect x="30" y="145" width="326" height="481" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="42" y="172" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">U1  Seeed XIAO RP2040</text>
+<text x="42" y="195" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">XIAO_RP2040_DIP</text>
+<path d="M45,218 L95,218" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="213" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="105" y="223" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_3V3</text>
+<path d="M45,247 L95,247" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="242" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="105" y="252" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">BTN_MODE</text>
+<path d="M45,276 L95,276" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="271" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="105" y="281" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">BTN_NEXT</text>
+<path d="M45,305 L95,305" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="300" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="105" y="310" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">NC_U1_4</text>
+<path d="M87,299 L99,311" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M87,311 L99,299" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M45,334 L95,334" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="329" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">5</text>
+<text x="105" y="339" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">NC_U1_5</text>
+<path d="M87,328 L99,340" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M87,340 L99,328" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M45,363 L95,363" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="358" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">6</text>
+<text x="105" y="368" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">NC_U1_6</text>
+<path d="M87,357 L99,369" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M87,369 L99,357" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M45,392 L95,392" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="387" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">7</text>
+<text x="105" y="397" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">NC_U1_7</text>
+<path d="M87,386 L99,398" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M87,398 L99,386" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M45,421 L95,421" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="416" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">8</text>
+<text x="105" y="426" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">NC_U1_8</text>
+<path d="M87,415 L99,427" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M87,427 L99,415" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M45,450 L95,450" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="445" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">9</text>
+<text x="105" y="455" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">NC_U1_9</text>
+<path d="M87,444 L99,456" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M87,456 L99,444" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M45,479 L95,479" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="474" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">10</text>
+<text x="105" y="484" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">NC_U1_10</text>
+<path d="M87,473 L99,485" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M87,485 L99,473" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M45,508 L95,508" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="503" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">11</text>
+<text x="105" y="513" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">NC_U1_11</text>
+<path d="M87,502 L99,514" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M87,514 L99,502" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M45,537 L95,537" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="532" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">12</text>
+<text x="105" y="542" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">3V3</text>
+<path d="M45,566 L95,566" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="561" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">13</text>
+<text x="105" y="571" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M45,595 L95,595" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="590" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">14</text>
+<text x="105" y="600" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">VBUS</text>
+<rect x="384" y="145" width="326" height="220" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="396" y="172" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">U2  SN74AHCT1G125DBVR</text>
+<text x="396" y="195" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">SOT23_5</text>
+<path d="M399,218 L449,218" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="213" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="459" y="223" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M399,247 L449,247" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="242" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="459" y="252" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_3V3</text>
+<path d="M399,276 L449,276" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="271" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="459" y="281" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M399,305 L449,305" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="300" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="459" y="310" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_BUFFER</text>
+<path d="M399,334 L449,334" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="329" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">5</text>
+<text x="459" y="339" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<rect x="738" y="145" width="326" height="191" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="750" y="172" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">D1  WS2812B-MINI-V6</text>
+<text x="750" y="195" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">WS2812B_MINI_V6_3535</text>
+<path d="M753,218 L803,218" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="213" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="813" y="223" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M753,247 L803,247" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="242" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="813" y="252" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_1</text>
+<path d="M753,276 L803,276" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="271" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="813" y="281" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M753,305 L803,305" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="300" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="813" y="310" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_DIN</text>
+<rect x="1092" y="145" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1104" y="172" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C1  100nF 16V X7R</text>
+<text x="1104" y="195" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M1107,218 L1157,218" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="213" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1167" y="223" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1107,247 L1157,247" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="242" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1167" y="252" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="1446" y="145" width="326" height="191" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1458" y="172" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">D2  WS2812B-MINI-V6</text>
+<text x="1458" y="195" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">WS2812B_MINI_V6_3535</text>
+<path d="M1461,218 L1511,218" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="213" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1521" y="223" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1461,247 L1511,247" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="242" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1521" y="252" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_2</text>
+<path d="M1461,276 L1511,276" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="271" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="1521" y="281" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M1461,305 L1511,305" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="300" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="1521" y="310" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_1</text>
+<rect x="1092" y="296" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1104" y="323" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C2  100nF 16V X7R</text>
+<text x="1104" y="346" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M1107,369 L1157,369" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="364" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1167" y="374" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1107,398 L1157,398" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="393" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1167" y="403" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="738" y="354" width="326" height="191" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="750" y="381" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">D3  WS2812B-MINI-V6</text>
+<text x="750" y="404" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">WS2812B_MINI_V6_3535</text>
+<path d="M753,427 L803,427" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="422" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="813" y="432" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M753,456 L803,456" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="451" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="813" y="461" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_3</text>
+<path d="M753,485 L803,485" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="480" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="813" y="490" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M753,514 L803,514" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="509" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="813" y="519" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_2</text>
+<rect x="1446" y="354" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1458" y="381" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C3  100nF 16V X7R</text>
+<text x="1458" y="404" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M1461,427 L1511,427" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="422" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1521" y="432" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1461,456 L1511,456" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="451" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1521" y="461" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="384" y="383" width="326" height="191" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="396" y="410" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">D4  WS2812B-MINI-V6</text>
+<text x="396" y="433" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">WS2812B_MINI_V6_3535</text>
+<path d="M399,456 L449,456" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="451" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="459" y="461" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M399,485 L449,485" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="480" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="459" y="490" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_4</text>
+<path d="M399,514 L449,514" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="509" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="459" y="519" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M399,543 L449,543" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="538" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="459" y="548" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_3</text>
+<rect x="1092" y="447" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1104" y="474" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C4  100nF 16V X7R</text>
+<text x="1104" y="497" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M1107,520 L1157,520" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="515" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1167" y="525" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1107,549 L1157,549" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="544" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1167" y="554" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="1446" y="505" width="326" height="191" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1458" y="532" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">D5  WS2812B-MINI-V6</text>
+<text x="1458" y="555" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">WS2812B_MINI_V6_3535</text>
+<path d="M1461,578 L1511,578" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="573" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1521" y="583" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1461,607 L1511,607" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="602" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1521" y="612" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_5</text>
+<path d="M1461,636 L1511,636" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="631" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="1521" y="641" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M1461,665 L1511,665" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="660" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="1521" y="670" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_4</text>
+<rect x="738" y="563" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="750" y="590" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C5  100nF 16V X7R</text>
+<text x="750" y="613" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M753,636 L803,636" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="631" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="813" y="641" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M753,665 L803,665" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="660" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="813" y="670" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="384" y="592" width="326" height="191" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="396" y="619" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">D6  WS2812B-MINI-V6</text>
+<text x="396" y="642" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">WS2812B_MINI_V6_3535</text>
+<path d="M399,665 L449,665" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="660" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="459" y="670" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M399,694 L449,694" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="689" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="459" y="699" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_6</text>
+<path d="M399,723 L449,723" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="718" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="459" y="728" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M399,752 L449,752" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="747" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="459" y="757" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_5</text>
+<rect x="1092" y="598" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1104" y="625" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C6  100nF 16V X7R</text>
+<text x="1104" y="648" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M1107,671 L1157,671" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="666" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1167" y="676" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1107,700 L1157,700" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="695" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1167" y="705" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="30" y="644" width="326" height="191" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="42" y="671" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">D7  WS2812B-MINI-V6</text>
+<text x="42" y="694" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">WS2812B_MINI_V6_3535</text>
+<path d="M45,717 L95,717" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="712" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="105" y="722" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M45,746 L95,746" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="741" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="105" y="751" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_7</text>
+<path d="M45,775 L95,775" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="770" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="105" y="780" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M45,804 L95,804" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="799" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="105" y="809" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_6</text>
+<rect x="738" y="714" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="750" y="741" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C7  100nF 16V X7R</text>
+<text x="750" y="764" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M753,787 L803,787" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="782" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="813" y="792" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M753,816 L803,816" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="811" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="813" y="821" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="1446" y="714" width="326" height="191" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1458" y="741" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">D8  WS2812B-MINI-V6</text>
+<text x="1458" y="764" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">WS2812B_MINI_V6_3535</text>
+<path d="M1461,787 L1511,787" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="782" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1521" y="792" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1461,816 L1511,816" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="811" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1521" y="821" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">NC_D8_OUT</text>
+<path d="M1503,810 L1515,822" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M1503,822 L1515,810" fill="none" stroke="#1a8881" stroke-width="2"/>
+<path d="M1461,845 L1511,845" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="840" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">3</text>
+<text x="1521" y="850" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<path d="M1461,874 L1511,874" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="869" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">4</text>
+<text x="1521" y="879" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">PIXEL_7</text>
+<rect x="1092" y="749" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1104" y="776" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C8  100nF 16V X7R</text>
+<text x="1104" y="799" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M1107,822 L1157,822" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="817" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1167" y="827" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1107,851 L1157,851" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="846" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1167" y="856" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="384" y="801" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="396" y="828" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">R1  330R 1%</text>
+<text x="396" y="851" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M399,874 L449,874" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="869" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="459" y="879" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_BUFFER</text>
+<path d="M399,903 L449,903" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="898" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="459" y="908" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_DIN</text>
+<rect x="30" y="853" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="42" y="880" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">R2  100k 1%</text>
+<text x="42" y="903" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M45,926 L95,926" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="921" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="105" y="931" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_3V3</text>
+<path d="M45,955 L95,955" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="950" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="105" y="960" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="738" y="865" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="750" y="892" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">R3  10k 1%</text>
+<text x="750" y="915" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M753,938 L803,938" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="933" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="813" y="943" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">3V3</text>
+<path d="M753,967 L803,967" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="962" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="813" y="972" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">BTN_MODE</text>
+<rect x="1092" y="900" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1104" y="927" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">R4  10k 1%</text>
+<text x="1104" y="950" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M1107,973 L1157,973" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="968" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1167" y="978" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">3V3</text>
+<path d="M1107,1002 L1157,1002" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="997" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1167" y="1007" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">BTN_NEXT</text>
+<rect x="1446" y="923" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1458" y="950" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C9  100nF 16V X7R</text>
+<text x="1458" y="973" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M1461,996 L1511,996" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="991" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1521" y="1001" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M1461,1025 L1511,1025" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="1020" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1521" y="1030" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="384" y="952" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="396" y="979" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C10  10uF 16V X5R</text>
+<text x="396" y="1002" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M399,1025 L449,1025" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="1020" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="459" y="1030" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M399,1054 L449,1054" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="404" y="1049" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="459" y="1059" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="30" y="1004" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="42" y="1031" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">C11  10uF 16V X5R</text>
+<text x="42" y="1054" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">0805</text>
+<path d="M45,1077 L95,1077" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="1072" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="105" y="1082" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<path d="M45,1106 L95,1106" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="50" y="1101" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="105" y="1111" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="738" y="1016" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="750" y="1043" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">F1  PTC 0.5A 1812</text>
+<text x="750" y="1066" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">1812</text>
+<path d="M753,1089 L803,1089" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="1084" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="813" y="1094" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">VBUS</text>
+<path d="M753,1118 L803,1118" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="758" y="1113" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="813" y="1123" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">LED_5V</text>
+<rect x="1092" y="1051" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1104" y="1078" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">S1  TL3342F160QG</text>
+<text x="1104" y="1101" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">SW_SPST_TL3342</text>
+<path d="M1107,1124 L1157,1124" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="1119" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1167" y="1129" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">BTN_MODE</text>
+<path d="M1107,1153 L1157,1153" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1112" y="1148" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1167" y="1158" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<rect x="1446" y="1074" width="326" height="133" rx="7" fill="#ffffff" stroke="#9fada9"/>
+<text x="1458" y="1101" font-size="17" fill="#233c42" font-family="Arial,SimHei,sans-serif">S2  TL3342F160QG</text>
+<text x="1458" y="1124" font-size="13" fill="#687c7b" font-family="Arial,SimHei,sans-serif">SW_SPST_TL3342</text>
+<path d="M1461,1147 L1511,1147" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="1142" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">1</text>
+<text x="1521" y="1152" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">BTN_NEXT</text>
+<path d="M1461,1176 L1511,1176" fill="none" stroke="#1a8881" stroke-width="2"/>
+<text x="1466" y="1171" font-size="12" fill="#233c42" font-family="Arial,SimHei,sans-serif">2</text>
+<text x="1521" y="1181" font-size="15" fill="#233c42" font-family="Arial,SimHei,sans-serif">GND</text>
+<text x="35" y="1600" font-size="16" fill="#233c42" font-family="Arial,SimHei,sans-serif">D1-&gt;D8: 1 VDD, 2 DOUT, 3 GND, 4 DIN; each C1-C8 = 100nF from LED_5V to GND. D8 DOUT intentionally open.</text>
+<text x="35" y="1630" font-size="16" fill="#233c42" font-family="Arial,SimHei,sans-serif">NFC TAG1: NTAG213 preassembled sticker &lt;=22mm, unprogrammed/unlocked. No battery. Revision is a prototype, not hardware tested.</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "scope": "Host simulation only; MCU peripherals / real LED waveform not tested",
+  "tests": [
+    {
+      "name": "test_effects.py",
+      "passed": true,
+      "output": "PASS: all effect modes / limits / off / short press debounce / long press once"
+    },
+    {
+      "name": "test_main_host.py",
+      "passed": true,
+      "output": "CDUT Night Walk V3: mode=GP27, next=GP28, data=GP26\nPASS: simulated main startup, GPIO map, buttons, frame writes, shutdown blackout; not MCU timing/hardware validation"
+    }
+  ]
+}

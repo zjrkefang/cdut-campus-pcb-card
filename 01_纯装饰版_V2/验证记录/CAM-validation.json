@@ -1,0 +1,65 @@
+{
+  "parser_warnings": [
+    "D:\\GPT program bin\\平常\\CDUT_PCB_Card\\college-update\\revision-v2\\output\\gerber\\Drill_NPTH_Through.DRL:11 \"G90\": G90 header statement found after end of header",
+    "File identification returned ambiguous results. Please raise an issue on the gerbonara tracker and if possible please provide these input files for reference."
+  ],
+  "layers": {
+    "F.Cu": {
+      "objects": 577,
+      "area_mm2": 547.689805,
+      "geometry_difference_mm2": 0.00308212,
+      "matched": true
+    },
+    "B.Cu": {
+      "objects": 17,
+      "area_mm2": 260.704976,
+      "geometry_difference_mm2": 0.00176627,
+      "matched": true
+    },
+    "F.Mask": {
+      "objects": 563,
+      "area_mm2": 684.354568,
+      "geometry_difference_mm2": 0.0034125,
+      "matched": true
+    },
+    "B.Mask": {
+      "objects": 17,
+      "area_mm2": 367.186524,
+      "geometry_difference_mm2": 0.0018819,
+      "matched": true
+    },
+    "F.SilkS": {
+      "objects": 709,
+      "area_mm2": 299.489276,
+      "geometry_difference_mm2": 0.00504594,
+      "matched": true
+    },
+    "B.SilkS": {
+      "objects": 109,
+      "area_mm2": 101.345259,
+      "geometry_difference_mm2": 0.00132102,
+      "matched": true
+    }
+  },
+  "board": {
+    "size_mm": [
+      100,
+      70
+    ],
+    "npth_count": 1,
+    "npth_diameter_mm": 3.0,
+    "npth_center_mm": [
+      4.8,
+      65.2
+    ]
+  },
+  "F": {
+    "copper_to_hole_mm": 6.8021,
+    "silk_to_opening_mm": 0.1997
+  },
+  "B": {
+    "copper_to_hole_mm": 0.5998,
+    "silk_to_opening_mm": 1.7723
+  },
+  "passed": true
+}

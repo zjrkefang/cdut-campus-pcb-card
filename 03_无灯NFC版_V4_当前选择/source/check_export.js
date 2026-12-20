@@ -1,0 +1,12 @@
+const tab=await eda.dmt_EditorControl.openDocument('a7e21654c4094d23');
+if(!tab||!await eda.dmt_EditorControl.waitForDocumentReady(tab))throw Error('Board not ready');
+const counts={components:(await eda.pcb_PrimitiveComponent.getAll()).length,pads:(await eda.pcb_PrimitivePad.getAll()).length,vias:(await eda.pcb_PrimitiveVia.getAll()).length};
+if(counts.components||counts.pads||counts.vias)throw Error('Unexpected electronic parts '+JSON.stringify(counts));
+const fills={};for(const n of [1,2,3,4,5,6])fills[n]=(await eda.pcb_PrimitiveFill.getAll(n)).length;
+for(const n of [1,2,3,4,5,6])if(fills[n]<5)throw Error('Missing artwork layer '+n);
+const drc=await eda.pcb_Drc.check(true,false,true);
+const f=await eda.pcb_ManufactureData.getGerberFile('CDUT-NFC-V4');
+if(!f||f.size<10000)throw Error('Gerber export empty');
+let s='';const a=new Uint8Array(await f.arrayBuffer());
+for(let i=0;i<a.length;i+=4096)s+=String.fromCharCode(...a.slice(i,i+4096));
+return {counts,fills,drc,gerberBytes:f.size,gerberBase64:btoa(s)};

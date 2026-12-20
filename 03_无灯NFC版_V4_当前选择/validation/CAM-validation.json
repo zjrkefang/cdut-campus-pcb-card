@@ -1,0 +1,68 @@
+{
+  "parser_warnings": [
+    "D:\\GPT program bin\\平常\\CDUT_PCB_Card\\college-update\\revision-v4\\output\\gerber\\Drill_NPTH_Through.DRL:11 \"G90\": G90 header statement found after end of header",
+    "File identification returned ambiguous results. Please raise an issue on the gerbonara tracker and if possible please provide these input files for reference."
+  ],
+  "layers": {
+    "F.Cu": {
+      "objects": 574,
+      "area_mm2": 544.3187079414987,
+      "difference_mm2": 0.0030784976605968775,
+      "hausdorff_mm": 6.723464571181249e-06
+    },
+    "F.Mask": {
+      "objects": 560,
+      "area_mm2": 680.0198315306,
+      "difference_mm2": 0.0034093865543496087,
+      "hausdorff_mm": 6.998087647027363e-06
+    },
+    "F.SilkS": {
+      "objects": 666,
+      "area_mm2": 307.2393607836994,
+      "difference_mm2": 0.005295933570514756,
+      "hausdorff_mm": 7.071067816622076e-06
+    },
+    "B.Cu": {
+      "objects": 15,
+      "area_mm2": 128.42400893974914,
+      "difference_mm2": 0.001836430022434731,
+      "hausdorff_mm": 6.645626504223184e-06
+    },
+    "B.Mask": {
+      "objects": 15,
+      "area_mm2": 191.0730939390007,
+      "difference_mm2": 0.0016073781706542041,
+      "hausdorff_mm": 6.427015701544421e-06
+    },
+    "B.SilkS": {
+      "objects": 264,
+      "area_mm2": 120.79842634415121,
+      "difference_mm2": 0.0025248518085336413,
+      "hausdorff_mm": 7.071067809085633e-06
+    }
+  },
+  "F": {
+    "nfc_copper_free": true,
+    "silk_to_opening_mm": 0.1997522341898001,
+    "copper_to_hole_mm": 6.802144840153665
+  },
+  "B": {
+    "nfc_copper_free": true,
+    "silk_to_opening_mm": 3.7918299999999974,
+    "copper_to_hole_mm": 0.5999524018759607
+  },
+  "passed": true,
+  "board_size_mm": [
+    100,
+    70
+  ],
+  "drills": [
+    {
+      "x": 4.8,
+      "y": 4.799999999999997,
+      "diameter": 3.0
+    }
+  ],
+  "plated_holes": 0,
+  "production_zip_sha256": "b8cb9982f00fb5fc9945f1cb0a83cec3a7337abec5695983ca77139572068bd8"
+}

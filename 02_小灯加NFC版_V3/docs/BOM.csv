@@ -1,0 +1,14 @@
+﻿Designator,Quantity,Value,Footprint,Suggested MPN / specification,Assembly note
+U1,1,Seeed XIAO RP2040,XIAO_RP2040_DIP,102010428,手焊；配两条 1x7 / 2.54mm 直排针；USB 朝卡片底边
+"D1,D2,D3,D4,D5,D6,D7,D8",8,WS2812B-MINI-V6,WS2812B_MINI_V6_3535,WS2812B-MINI-V6,"必须 MINI-V6 对应引脚；1=VDD, 2=DOUT, 3=GND, 4=DIN"
+"C1,C2,C3,C4,C5,C6,C7,C8,C9",9,100nF 16V X7R,0805,GRM21BR71C104KA01L,SMT；实际来料方向以装配图焊盘编号为准
+U2,1,SN74AHCT1G125DBVR,SOT23_5,SN74AHCT1G125DBVR,必须 AHCT 5V 供电型号；不要替换为 HC
+R1,1,330R 1%,0805,RC0805FR-07330RL,SMT；实际来料方向以装配图焊盘编号为准
+R2,1,100k 1%,0805,RC0805FR-07100KL,SMT；实际来料方向以装配图焊盘编号为准
+"R3,R4",2,10k 1%,0805,RC0805FR-0710KL,SMT；实际来料方向以装配图焊盘编号为准
+"C10,C11",2,10uF 16V X5R,0805,GRM21BR61C106KE15L,SMT；实际来料方向以装配图焊盘编号为准
+F1,1,PTC 0.5A 1812,1812,MF-MSMF050-2,SMT；实际来料方向以装配图焊盘编号为准
+"S1,S2",2,TL3342F160QG,SW_SPST_TL3342,TL3342F160QG,SMT；实际来料方向以装配图焊盘编号为准
+"JH1,JH2",2,1x7 2.54mm through-hole straight male pin header,2.54mm pitch; square pin <=0.64mm,通用排针,模块与载板之间保留绝缘塑胶间隔；手焊
+TAG1,1,"NTAG213 writable blank NFC sticker, round <=22mm",adhesive back,成品标签；非裸芯片,贴于背面指定圈内；先不写入、不锁定
+USB,1,5V USB-C data cable,external,自备,下载需数据线；正常使用 USB 5V

@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "value": {
+    "counts": {
+      "components": 28,
+      "pads": 91
+    },
+    "drc": [],
+    "gerberBytes": 552977
+  }
+}
