@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "components": 7,
+  "pins": 20,
+  "pin_networks": {
+    "U1": {
+      "1": "ANT_A",
+      "2": "GND",
+      "3": "GND",
+      "4": "",
+      "5": "GND",
+      "6": "GND",
+      "7": "EH_OUT",
+      "8": "ANT_B"
+    },
+    "C1": {
+      "1": "GND",
+      "2": "EH_OUT"
+    },
+    "C2": {
+      "1": "ANT_A",
+      "2": "ANT_B"
+    },
+    "C3": {
+      "1": "ANT_A",
+      "2": "ANT_B"
+    },
+    "R1": {
+      "1": "EH_OUT",
+      "2": "LED_A"
+    },
+    "D1": {
+      "1": "GND",
+      "2": "LED_A"
+    },
+    "ANT1": {
+      "1": "ANT_A",
+      "2": "ANT_B"
+    }
+  }
+}

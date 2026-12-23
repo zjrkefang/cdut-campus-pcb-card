@@ -1,0 +1,118 @@
+{
+  "layers": {
+    "F.Cu": {
+      "objects": 72,
+      "area_mm2": 313.00810421816794,
+      "difference_mm2": 3.707277543679276e-12,
+      "hausdorff_mm": 1.5888218580782548e-14
+    },
+    "B.Cu": {
+      "objects": 24,
+      "area_mm2": 17.185927563104766,
+      "difference_mm2": 2.31293755702739e-14,
+      "hausdorff_mm": 1.4210854715202004e-14
+    },
+    "F.Mask": {
+      "objects": 20,
+      "area_mm2": 14.682063862546606,
+      "difference_mm2": 0.0002364380193396435,
+      "hausdorff_mm": 6.022718974934376e-05
+    },
+    "B.Mask": {
+      "objects": 0,
+      "area_mm2": 0.0,
+      "difference_mm2": 0.0,
+      "hausdorff_mm": 0
+    },
+    "F.SilkS": {
+      "objects": 1228,
+      "area_mm2": 864.8806584888038,
+      "difference_mm2": 0.007702575496863151,
+      "hausdorff_mm": 7.071067816622076e-06
+    },
+    "B.SilkS": {
+      "objects": 315,
+      "area_mm2": 134.03858528775,
+      "difference_mm2": 0.002521025282479371,
+      "hausdorff_mm": 7.07190745071347e-06
+    },
+    "F.Paste": {
+      "objects": 16,
+      "area_mm2": 9.100000000000001,
+      "difference_mm2": 1.0658141036401503e-13,
+      "hausdorff_mm": 7.105427357601002e-15
+    }
+  },
+  "parser_warnings": [
+    "D:\\GPT program bin\\平常\\CDUT_PCB_Card\\revision-v5\\output\\gerber\\Drill_NPTH_Through.DRL:11 \"G90\": G90 header statement found after end of header",
+    "File identification returned ambiguous results. Please raise an issue on the gerbonara tracker and if possible please provide these input files for reference.",
+    "D:\\GPT program bin\\平常\\CDUT_PCB_Card\\revision-v5\\output\\gerber\\Drill_PTH_Through.DRL:11 \"G90\": G90 header statement found after end of header",
+    "File identification returned ambiguous results. Please raise an issue on the gerbonara tracker and if possible please provide these input files for reference."
+  ],
+  "passed": true,
+  "holes": [
+    {
+      "x": 4.8,
+      "y": 4.799999999999997,
+      "diameter": 3.0,
+      "plated": false
+    },
+    {
+      "x": 98.4,
+      "y": 60.0,
+      "diameter": 0.3,
+      "plated": true
+    },
+    {
+      "x": 87.2,
+      "y": 59.025,
+      "diameter": 0.3,
+      "plated": true
+    },
+    {
+      "x": 94.2,
+      "y": 59.675,
+      "diameter": 0.3,
+      "plated": true
+    },
+    {
+      "x": 96.6,
+      "y": 58.8,
+      "diameter": 0.3,
+      "plated": true
+    },
+    {
+      "x": 82.0,
+      "y": 56.1,
+      "diameter": 0.3,
+      "plated": true
+    },
+    {
+      "x": 87.9,
+      "y": 60.325,
+      "diameter": 0.3,
+      "plated": true
+    },
+    {
+      "x": 94.0,
+      "y": 61.6,
+      "diameter": 0.3,
+      "plated": true
+    },
+    {
+      "x": 95.8,
+      "y": 59.0,
+      "diameter": 0.3,
+      "plated": true
+    },
+    {
+      "x": 78.25,
+      "y": 57.2,
+      "diameter": 0.3,
+      "plated": true
+    }
+  ],
+  "engineering_prototype": true,
+  "rf_performance_tested": false,
+  "source_zip_sha256": "cc13a9f9127e651e89bf9be72fc9512e9c322f84afbbb9ebfb253adc6f70b4a6"
+}

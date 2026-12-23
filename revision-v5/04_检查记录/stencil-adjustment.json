@@ -1,0 +1,24 @@
+{
+  "removed_apertures_front_mm": [
+    [
+      90.2,
+      52.7
+    ],
+    [
+      91.8,
+      52.7
+    ],
+    [
+      98.4,
+      60
+    ],
+    [
+      96.6,
+      60
+    ]
+  ],
+  "reason": "C3 is DNP; ANT1 is copper printed on PCB, not an assembled component",
+  "duplicate_drill_removed": "Drill_PTH_Through_Via.DRL duplicates the all-PTH file on this board; verified identical coordinates",
+  "native_reexport_note": "EDA export includes these apertures despite negative paste expansion; repeat exclusion when re-exporting",
+  "remaining_apertures": 16
+}

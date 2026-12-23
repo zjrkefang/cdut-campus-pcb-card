@@ -1,0 +1,90 @@
+{
+  "name": "成都理工大学地图卡_V5_NFC感应灯_待实测",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-20 19:44:35",
+  "updated_at": "2026-12-20 19:44:35",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "V5 batteryless field-powered NFC LED engineering prototype; RF tuning and hardware tests required",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "9c193de09a135a55",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "NFC感应亮灯": {
+        "uuid": "NFC感应亮灯",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "728d72bfd0075a55": {
+        "uuid": "728d72bfd0075a55",
+        "name": "NFC感应亮灯",
+        "board": "NFC感应亮灯",
+        "source": "",
+        "version": "1",
+        "updateTime": 1797900000000
+      }
+    },
+    "sheets": {
+      "9c193de09a135a55": {
+        "uuid": "9c193de09a135a55",
+        "title": "P1_NFC感应亮灯",
+        "schematic_uuid": "728d72bfd0075a55",
+        "zIndex": 1,
+        "source": "",
+        "version": "1",
+        "updateTime": 1797900000000
+      }
+    },
+    "pcbs": {
+      "782edf4ce0915a55": {
+        "uuid": "782edf4ce0915a55",
+        "title": "V5_NFC感应亮灯",
+        "board": "NFC感应亮灯",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797866058747",
+        "updateTime": 1797866058747
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "9c193de09a135a55",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

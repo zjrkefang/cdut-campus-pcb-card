@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "minimum_distinct_net_clearance_mm": 0.14999999999999858,
+  "closest_pair": [
+    "track0",
+    "track9"
+  ],
+  "errors": [],
+  "connectivity": {
+    "ANT_A": [
+      [
+        "U1.1",
+        "C2.1",
+        "C3.1",
+        "ANT1.1",
+        "track0",
+        "track1",
+        "track3",
+        "track4",
+        "via0",
+        "via0",
+        "via1",
+        "via1"
+      ]
+    ],
+    "ANT_B": [
+      [
+        "U1.8",
+        "C2.2",
+        "C3.2",
+        "ANT1.2",
+        "track2",
+        "track5",
+        "track6"
+      ]
+    ],
+    "EH_OUT": [
+      [
+        "U1.7",
+        "C1.2",
+        "R1.1",
+        "track7",
+        "track8",
+        "track9",
+        "track10",
+        "track11",
+        "via2",
+        "via2",
+        "via3",
+        "via3",
+        "via4",
+        "via4"
+      ]
+    ],
+    "GND": [
+      [
+        "U1.2",
+        "U1.3",
+        "U1.5",
+        "U1.6",
+        "C1.1",
+        "D1.1",
+        "track13",
+        "track14",
+        "track15",
+        "track16",
+        "track17",
+        "track18",
+        "via5",
+        "via5",
+        "via6",
+        "via6",
+        "via7",
+        "via7",
+        "via8",
+        "via8"
+      ]
+    ],
+    "LED_A": [
+      [
+        "R1.2",
+        "D1.2",
+        "track12"
+      ]
+    ],
+    "NC_FD": [
+      [
+        "U1.4"
+      ]
+    ]
+  },
+  "intentional_inductor": "ANT1 joins ANT_A to ANT_B through a continuous printed coil; excluded from DC short test",
+  "limits": "Geometry only. Does not establish RF resonance, component function, phone compatibility or LED brightness."
+}

@@ -1,0 +1,232 @@
+[
+  {
+    "path": "01_嘉立创原生工程/pcb/V5_NFC感应亮灯.epcb2",
+    "sha256": "922880da06c47c20e63aaa284ddfd66b2ab2f46754d447ab8e7927c46643d757",
+    "bytes": 1734353
+  },
+  {
+    "path": "01_嘉立创原生工程/sch/NFC感应亮灯/NFC感应亮灯.ecfg",
+    "sha256": "7d4ccdc7b876a3f349dfe1235a6171ef48f3cacb1423ba91e146f45b740c4923",
+    "bytes": 303
+  },
+  {
+    "path": "01_嘉立创原生工程/sch/NFC感应亮灯/P1_NFC感应亮灯.esch2",
+    "sha256": "73e1dd69ad5e9f5388f831071bf65f063f750078ece4ade687753c118e549d82",
+    "bytes": 118884
+  },
+  {
+    "path": "01_嘉立创原生工程/成都理工大学地图卡_V5_NFC感应灯_待实测.eprj3",
+    "sha256": "1a62124a0e28c019fd6cc453b951f85a96e68d0463e7ada28384895867639347",
+    "bytes": 2464
+  },
+  {
+    "path": "02_工程样板打样/BOM-五项实际装配.csv",
+    "sha256": "083d6d9db87a0ffbc283c8803a08034b5deed14425b44a850c67ba03f2267b6c",
+    "bytes": 673
+  },
+  {
+    "path": "02_工程样板打样/CDUT-V5-NFC-Light-ENGINEERING-Gerber.zip",
+    "sha256": "cc13a9f9127e651e89bf9be72fc9512e9c322f84afbbb9ebfb253adc6f70b4a6",
+    "bytes": 446643
+  },
+  {
+    "path": "02_工程样板打样/PickAndPlace-五项实际装配.csv",
+    "sha256": "54f5c9e225e9a4e39aae90fd84f00118cd10aa4ad3565c487228e3fbf2f120b5",
+    "bytes": 144
+  },
+  {
+    "path": "02_工程样板打样/装配注意.txt",
+    "sha256": "954e669bc8466d4d6093d081139733649e46722377028525a2310a4d4629236a",
+    "bytes": 431
+  },
+  {
+    "path": "03_预览与原理图/back.png",
+    "sha256": "6fbbbce08e073b88b0e6c9891941d21dd3b5d81e0037004f2600f06075d1e3ef",
+    "bytes": 61869
+  },
+  {
+    "path": "03_预览与原理图/back.svg",
+    "sha256": "a8c52e452c3bf4509f57c5cdeb2036882c5f388435c294cbbd86d104611adcf5",
+    "bytes": 444307
+  },
+  {
+    "path": "03_预览与原理图/CAM-back.png",
+    "sha256": "d3103b97dcd047dd382783c17b693d25aeddab490395ffde9189ea7ebd63aee5",
+    "bytes": 30074
+  },
+  {
+    "path": "03_预览与原理图/CAM-front.png",
+    "sha256": "9035bb3f98897220a72db7b29db2b1d1ad3e00c5f7530e3bfeb981f07219a132",
+    "bytes": 68573
+  },
+  {
+    "path": "03_预览与原理图/front.png",
+    "sha256": "6779f33a84d8c0c7834a08b0b4e295b7eceaf93ef4e002fe0cbd077704ab3567",
+    "bytes": 191578
+  },
+  {
+    "path": "03_预览与原理图/front.svg",
+    "sha256": "a4aa932bdb8dd670950279ff81d87cff7242daf2663faae736e230d14dc81f84",
+    "bytes": 663545
+  },
+  {
+    "path": "03_预览与原理图/V5原理图.pdf",
+    "sha256": "23858e5be8602a394b381e130198c27be435486422cbef28e56fab09f08bc2e5",
+    "bytes": 107542
+  },
+  {
+    "path": "03_预览与原理图/V5原理图.png",
+    "sha256": "b892dc125e3a4800503f98f7c0fc13f0fc23cf1dae016fcc0cf33a70883fcb83",
+    "bytes": 98593
+  },
+  {
+    "path": "03_预览与原理图/V5正反面预览.png",
+    "sha256": "231ea9083fc58ebe0b42f3a3ec77fa5296114a92245202217b1fab71fd2ecff6",
+    "bytes": 685113
+  },
+  {
+    "path": "04_检查记录/CAM-validation.json",
+    "sha256": "72949f3c9ca631fb6d324cc1bb233acab73071e2f4dc1621fa60409bb92f7174",
+    "bytes": 3095
+  },
+  {
+    "path": "04_检查记录/design.json",
+    "sha256": "ef4d1602be39b798cf2616c8a0e6838ece426c8209dd0204456701c0b107e51a",
+    "bytes": 15185
+  },
+  {
+    "path": "04_检查记录/epcb2-format.json",
+    "sha256": "4fb1a07b3fe0116885bd25aa76ea2410785ed524f9ec8d5eb89b2a276760e680",
+    "bytes": 3176
+  },
+  {
+    "path": "04_检查记录/esch2-format.json",
+    "sha256": "875db23582129f0ed0e958e0dcf07d5e3c0c3fb396b5785ff8c6a162df934a22",
+    "bytes": 3209
+  },
+  {
+    "path": "04_检查记录/export.json",
+    "sha256": "12c6c12542aef2ce0b10525567a021d71b54d8ac61563d483dffe3abd3617834",
+    "bytes": 14485
+  },
+  {
+    "path": "04_检查记录/geometry-validation.json",
+    "sha256": "13aac3561050748e70f907f36b9f0afcea5482df1d58ec4c184f73ffe6cd6cdc",
+    "bytes": 1689
+  },
+  {
+    "path": "04_检查记录/inspect.json",
+    "sha256": "a8ef4ee89dc037bab86147ff7d1b4db79fae0abbe483485b0e9e72d74e535784",
+    "bytes": 18254
+  },
+  {
+    "path": "04_检查记录/netlist-validation.json",
+    "sha256": "23434c319daca106c25171573af675d49db991fcc88e72fec8193ec710dbde5d",
+    "bytes": 631
+  },
+  {
+    "path": "04_检查记录/stencil-adjustment.json",
+    "sha256": "e75cf51dfd9e47030e4558b11da74d35c719e23d9e8a1e5f1c293225e31caf66",
+    "bytes": 582
+  },
+  {
+    "path": "05_来源和源文件/artlib.py",
+    "sha256": "0ffa9c59b83a343db862b286e66211b7371437dcba572c501ca9cd581d89725f",
+    "bytes": 5051
+  },
+  {
+    "path": "05_来源和源文件/design.py",
+    "sha256": "9b612f54475af833432012aa811d1d09c98e26f5a19b6e9a9b2ec76004f57f3d",
+    "bytes": 12337
+  },
+  {
+    "path": "05_来源和源文件/eda_tool.py",
+    "sha256": "c6a7518e3a23579b8cb9c70753caf9b18df6df1eb5a9d56b9e492b6e8f211974",
+    "bytes": 2719
+  },
+  {
+    "path": "05_来源和源文件/export.js",
+    "sha256": "a10a0de94a501ed9c467c3560ca32497b8026956c8f088b68a99cec6f63cb6cc",
+    "bytes": 1309
+  },
+  {
+    "path": "05_来源和源文件/finish_cam.py",
+    "sha256": "3e01a2249798f7058d621fb12f4623110d0947edc6ba0dd38215ec5fb1be4fc1",
+    "bytes": 1762
+  },
+  {
+    "path": "05_来源和源文件/inspect.js",
+    "sha256": "ed8b7646ccbc356d44b117ec79c6db9092dbda4ccf5913b1fdc3bf0eee41ec19",
+    "bytes": 407
+  },
+  {
+    "path": "05_来源和源文件/native.py",
+    "sha256": "589919823b9ce87ed7353ded855678f04bf3f81b6d0bf5de614207331babd544",
+    "bytes": 15080
+  },
+  {
+    "path": "05_来源和源文件/package.py",
+    "sha256": "97e892dbbf36240f74e2e47b75881d719ac9387fd2ac2a78ecea25d688a292dd",
+    "bytes": 5027
+  },
+  {
+    "path": "05_来源和源文件/reference/AN11578.pdf",
+    "sha256": "efefd7d501f851510ebba60814bd4fe3372f5aac08a2a2b62ba4af636a9a8ddc",
+    "bytes": 92100
+  },
+  {
+    "path": "05_来源和源文件/reference/APT1608SURCK.pdf",
+    "sha256": "9e1b5b4425e7251bf67a228b42f881ef87ed5f4088d89dc1bcb74b29789dd156",
+    "bytes": 469206
+  },
+  {
+    "path": "05_来源和源文件/reference/blank.epcb2",
+    "sha256": "87de981cf97324455eb6975edb285668c565d3349537909880409f1638907a59",
+    "bytes": 31404
+  },
+  {
+    "path": "05_来源和源文件/reference/NT3H2111_2211.pdf",
+    "sha256": "44a7cbee1220999138538341392aacde5a87aed7a284974328e8297b132a20c8",
+    "bytes": 881999
+  },
+  {
+    "path": "05_来源和源文件/reference/project-template.eprj3",
+    "sha256": "9d256265b573f93f034abc4ec002f824fbd61e184a210660e1b9b2dcd5ee8426",
+    "bytes": 1792
+  },
+  {
+    "path": "05_来源和源文件/reference/TSSOP-8_3x3mm_P0.65mm.kicad_mod",
+    "sha256": "8d358f01ae43909de298b4ef5e31a0005566042176dbeccdb7ab70b98a1a9e57",
+    "bytes": 2562
+  },
+  {
+    "path": "05_来源和源文件/reference/v2-geometry.json",
+    "sha256": "9098ba87c2783ac6d8015c3969bf859a760fee6c6180ea7a368ea36b43012138",
+    "bytes": 2284841
+  },
+  {
+    "path": "05_来源和源文件/sync.js",
+    "sha256": "8b75a9bf202d6ba4ba98c9be2640305c075db76d175b4027e96ddb58e395e723",
+    "bytes": 468
+  },
+  {
+    "path": "05_来源和源文件/verify_cam.py",
+    "sha256": "4c6c8714adab43060b5498968117ce8f99a057dec034591fcf1fcc86f6ab8f8e",
+    "bytes": 4567
+  },
+  {
+    "path": "05_来源和源文件/verify_geometry.py",
+    "sha256": "d2407475ae04af7fabd3d6dc5e1f2c94dfc7b4aa9eb66c0daf27b0fd1f8ac5ab",
+    "bytes": 2607
+  },
+  {
+    "path": "05_来源和源文件/view.js",
+    "sha256": "f00b250caf45412ab08d3290a38dabf37277c15089b048c9ba654e59c8c5f15c",
+    "bytes": 368
+  },
+  {
+    "path": "README-先看这里.md",
+    "sha256": "9bec99d60a56d7de801b2e7f4f0ea66aead52e36738d8376aa0409654d29169a",
+    "bytes": 5195
+  }
+]

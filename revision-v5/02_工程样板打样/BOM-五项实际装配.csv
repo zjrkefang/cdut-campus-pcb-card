@@ -1,0 +1,6 @@
+﻿Comment,Designator,Footprint,Manufacturer Part,Quantity,LCSC Part #,备注
+NTAG I2C plus 1K,U1,TSSOP-8_3x3mm_P0.65mm,NT3H2111W0FTTJ,1,,需嘉立创匹配库存与封装；未核验料号价格
+180nF 10% X7R 16V,C1,0603_1608_metric,GRM188R71C184KA01D,1,,需嘉立创匹配库存与封装；未核验料号价格
+33pF 1% C0G / initial tuning,C2,0603_1608_metric,GRM1885C1H330FA01D,1,,需嘉立创匹配库存与封装；未核验料号价格
+2.2k 1%,R1,0603_1608_metric,RC0603FR-072K2L,1,,需嘉立创匹配库存与封装；未核验料号价格
+Hyper-red indicator,D1,LED_0603_1608_APT1608,APT1608SURCK,1,,需嘉立创匹配库存与封装；未核验料号价格

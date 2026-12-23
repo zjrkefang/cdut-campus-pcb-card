@@ -1,0 +1,100 @@
+{
+  "ok": true,
+  "value": {
+    "drc": [
+      {
+        "name": "Clearance Error in the same footprint",
+        "list": [
+          {
+            "name": "Track to Track",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Clearance Error in the same footprint",
+                "errorObjType": "Track to Track",
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "obj1": {
+                  "typeName": "Track",
+                  "suffix": "(ANT_B): e6e8"
+                },
+                "obj2": {
+                  "typeName": "Track",
+                  "suffix": "(ANT_A): e6e7"
+                },
+                "layer": "Top Layer",
+                "explanation": {
+                  "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+                  "param": {
+                    "minDistance": "0mil",
+                    "shouldBe": ">= 4mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "type": "ClearanceError"
+                  },
+                  "errData": {
+                    "globalIndex": "err2",
+                    "position": {
+                      "x": 380.3149569291338,
+                      "y": 9.84252409448817
+                    },
+                    "name": "copperThickness1oz",
+                    "obj1": "5f8ade4c9ff85777antenna8",
+                    "obj1Type": "Track",
+                    "obj2": "5f8ade4c9ff85777antenna7",
+                    "obj2Type": "Track",
+                    "minDistance": 0,
+                    "clearance": 0.40157,
+                    "errorType": "Safe Spacing",
+                    "isInSameComponent": true,
+                    "layerIds": [
+                      1
+                    ],
+                    "obj1Suffix": "(ANT_B): e6e8",
+                    "obj2Suffix": "(ANT_A): e6e7"
+                  }
+                },
+                "objs": [
+                  "5f8ade4c9ff85777antenna8",
+                  "5f8ade4c9ff85777antenna7"
+                ],
+                "globalIndex": "err2",
+                "pos": {
+                  "x": 380.3149569291338,
+                  "y": 9.84252409448817
+                },
+                "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|Track to Track"
+              }
+            ],
+            "count": 1,
+            "title": [
+              "Track",
+              "to",
+              "Track",
+              "(1)"
+            ],
+            "visible": true
+          }
+        ],
+        "visible": true,
+        "count": 1,
+        "title": [
+          "Clearance Error in the same footprint",
+          "(1)"
+        ]
+      }
+    ],
+    "gerberBytes": 456716,
+    "pcbNetlist": "{\n  \"version\": \"2.0.0\",\n  \"projectId\": \"0d5e484b2c402a9eac2644911624d48192b999c13ab9515aa153bb72f0a1449f\",\n  \"components\": {\n    \"e8172ccdc4e95afa\": {\n      \"props\": {\n        \"Footprint\": \"f0b3eb36644656c9\",\n        \"Designator\": \"U1\",\n        \"Manufacturer Part\": \"NT3H2111W0FTTJ\",\n        \"Value\": \"NTAG I2C plus 1K\",\n        \"Name\": \"NTAG I2C plus 1K\",\n        \"Add into BOM\": \"yes\",\n        \"Unique ID\": \"e8172ccdc4e95afa\",\n        \"Reuse Block\": \"\",\n        \"Group ID\": \"\",\n        \"Channel ID\": \"$1I1\",\n        \"DeviceName\": \"NTAG I2C plus 1K\",\n        \"FootprintName\": \"TSSOP-8_3x3mm_P0.65mm\",\n        \"Device\": \"c45cfac30f53588a\",\n        \"PCB Layer\": \"TopLayer\",\n        \"Convert to PCB\": \"yes\"\n      },\n      \"footprintAttrKeys\": [\n        \"Footprint\",\n        \"Designator\"\n      ],\n      \"pinInfoMap\": {\n        \"1\": {\n          \"name\": \"\",\n          \"number\": \"1\",\n          \"net\": \"ANT_A\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"2\": {\n          \"name\": \"\",\n          \"number\": \"2\",\n          \"net\": \"GND\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"3\": {\n          \"name\": \"\",\n          \"number\": \"3\",\n          \"net\": \"GND\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"4\": {\n          \"name\": \"\",\n          \"number\": \"4\",\n          \"net\": \"\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"5\": {\n          \"name\": \"\",\n          \"number\": \"5\",\n          \"net\": \"GND\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"6\": {\n          \"name\": \"\",\n          \"number\": \"6\",\n          \"net\": \"GND\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"7\": {\n          \"name\": \"\",\n          \"number\": \"7\",\n          \"net\": \"EH_OUT\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"8\": {\n          \"name\": \"\",\n          \"number\": \"8\",\n          \"net\": \"ANT_B\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        }\n      },\n      \"altLibs\": {}\n    },\n    \"9c8819527bd65dd6\": {\n      \"props\": {\n        \"Footprint\": \"dcec74eebd475413\",\n        \"Designator\": \"C1\",\n        \"Manufacturer Part\": \"GRM188R71C184KA01D\",\n        \"Value\": \"180nF 10% X7R 16V\",\n        \"Name\": \"180nF 10% X7R 16V\",\n        \"Add into BOM\": \"yes\",\n        \"Unique ID\": \"9c8819527bd65dd6\",\n        \"Reuse Block\": \"\",\n        \"Group ID\": \"\",\n        \"Channel ID\": \"$1I2\",\n        \"DeviceName\": \"180nF 10% X7R 16V\",\n        \"FootprintName\": \"0603_1608_metric\",\n        \"Device\": \"8f0ad84357a35900\",\n        \"PCB Layer\": \"TopLayer\",\n        \"Convert to PCB\": \"yes\"\n      },\n      \"footprintAttrKeys\": [\n        \"Footprint\",\n        \"Designator\"\n      ],\n      \"pinInfoMap\": {\n        \"1\": {\n          \"name\": \"\",\n          \"number\": \"1\",\n          \"net\": \"GND\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"2\": {\n          \"name\": \"\",\n          \"number\": \"2\",\n          \"net\": \"EH_OUT\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        }\n      },\n      \"altLibs\": {}\n    },\n    \"a5dead457aa0576c\": {\n      \"props\": {\n        \"Footprint\": \"70897550843a5fdb\",\n        \"Designator\": \"C2\",\n        \"Manufacturer Part\": \"GRM1885C1H330FA01D\",\n        \"Value\": \"33pF 1% C0G / initial tuning\",\n        \"Name\": \"33pF 1% C0G / initial tuning\",\n        \"Add into BOM\": \"yes\",\n        \"Unique ID\": \"a5dead457aa0576c\",\n        \"Reuse Block\": \"\",\n        \"Group ID\": \"\",\n        \"Channel ID\": \"$1I3\",\n        \"DeviceName\": \"33pF 1% C0G / initial tuning\",\n        \"FootprintName\": \"0603_1608_metric\",\n        \"Device\": \"5e303e6b9dde5687\",\n        \"PCB Layer\": \"TopLayer\",\n        \"Convert to PCB\": \"yes\"\n      },\n      \"footprintAttrKeys\": [\n        \"Footprint\",\n        \"Designator\"\n      ],\n      \"pinInfoMap\": {\n        \"1\": {\n          \"name\": \"\",\n          \"number\": \"1\",\n          \"net\": \"ANT_A\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"2\": {\n          \"name\": \"\",\n          \"number\": \"2\",\n          \"net\": \"ANT_B\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        }\n      },\n      \"altLibs\": {}\n    },\n    \"73232a8c516a54f5\": {\n      \"props\": {\n        \"Footprint\": \"3c6c36d6750953bf\",\n        \"Designator\": \"C3\",\n        \"Manufacturer Part\": \"C0G 0603; select after measurement\",\n        \"Value\": \"DNP / RF tuning\",\n        \"Name\": \"DNP / RF tuning\",\n        \"Add into BOM\": \"no\",\n        \"Unique ID\": \"73232a8c516a54f5\",\n        \"Reuse Block\": \"\",\n        \"Group ID\": \"\",\n        \"Channel ID\": \"$1I4\",\n        \"DeviceName\": \"DNP / RF tuning\",\n        \"FootprintName\": \"0603_1608_metric\",\n        \"Device\": \"c12462f2e3f05b65\",\n        \"PCB Layer\": \"TopLayer\",\n        \"Convert to PCB\": \"yes\"\n      },\n      \"footprintAttrKeys\": [\n        \"Footprint\",\n        \"Designator\"\n      ],\n      \"pinInfoMap\": {\n        \"1\": {\n          \"name\": \"\",\n          \"number\": \"1\",\n          \"net\": \"ANT_A\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"2\": {\n          \"name\": \"\",\n          \"number\": \"2\",\n          \"net\": \"ANT_B\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        }\n      },\n      \"altLibs\": {}\n    },\n    \"ba770c65a3175ab7\": {\n      \"props\": {\n        \"Footprint\": \"67647ab3da6b522c\",\n        \"Designator\": \"R1\",\n        \"Manufacturer Part\": \"RC0603FR-072K2L\",\n        \"Value\": \"2.2k 1%\",\n        \"Name\": \"2.2k 1%\",\n        \"Add into BOM\": \"yes\",\n        \"Unique ID\": \"ba770c65a3175ab7\",\n        \"Reuse Block\": \"\",\n        \"Group ID\": \"\",\n        \"Channel ID\": \"$1I5\",\n        \"DeviceName\": \"2.2k 1%\",\n        \"FootprintName\": \"0603_1608_metric\",\n        \"Device\": \"1d229796097f5488\",\n        \"PCB Layer\": \"TopLayer\",\n        \"Convert to PCB\": \"yes\"\n      },\n      \"footprintAttrKeys\": [\n        \"Footprint\",\n        \"Designator\"\n      ],\n      \"pinInfoMap\": {\n        \"1\": {\n          \"name\": \"\",\n          \"number\": \"1\",\n          \"net\": \"EH_OUT\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"2\": {\n          \"name\": \"\",\n          \"number\": \"2\",\n          \"net\": \"LED_A\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        }\n      },\n      \"altLibs\": {}\n    },\n    \"b091aa3bd81650ad\": {\n      \"props\": {\n        \"Footprint\": \"e8db6f113d8e597c\",\n        \"Designator\": \"D1\",\n        \"Manufacturer Part\": \"APT1608SURCK\",\n        \"Value\": \"Hyper-red indicator\",\n        \"Name\": \"Hyper-red indicator\",\n        \"Add into BOM\": \"yes\",\n        \"Unique ID\": \"b091aa3bd81650ad\",\n        \"Reuse Block\": \"\",\n        \"Group ID\": \"\",\n        \"Channel ID\": \"$1I6\",\n        \"DeviceName\": \"Hyper-red indicator\",\n        \"FootprintName\": \"LED_0603_1608_APT1608\",\n        \"Device\": \"fed81ca962585e0c\",\n        \"PCB Layer\": \"TopLayer\",\n        \"Convert to PCB\": \"yes\"\n      },\n      \"footprintAttrKeys\": [\n        \"Footprint\",\n        \"Designator\"\n      ],\n      \"pinInfoMap\": {\n        \"1\": {\n          \"name\": \"\",\n          \"number\": \"1\",\n          \"net\": \"GND\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"2\": {\n          \"name\": \"\",\n          \"number\": \"2\",\n          \"net\": \"LED_A\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        }\n      },\n      \"altLibs\": {}\n    },\n    \"5f8ade4c9ff85777\": {\n      \"props\": {\n        \"Footprint\": \"d09f110bd3ad51b2\",\n        \"Designator\": \"ANT1\",\n        \"Manufacturer Part\": \"Printed on PCB\",\n        \"Value\": \"PCB NFC loop / measure and tune\",\n        \"Name\": \"PCB NFC loop / measure and tune\",\n        \"Add into BOM\": \"no\",\n        \"Unique ID\": \"5f8ade4c9ff85777\",\n        \"Reuse Block\": \"\",\n        \"Group ID\": \"\",\n        \"Channel ID\": \"$1I7\",\n        \"DeviceName\": \"PCB NFC loop / measure and tune\",\n        \"FootprintName\": \"CDUT_NFC_LOOP_2T_100x70\",\n        \"Device\": \"551a1503e56f58d6\",\n        \"PCB Layer\": \"TopLayer\",\n        \"Convert to PCB\": \"yes\"\n      },\n      \"footprintAttrKeys\": [\n        \"Footprint\",\n        \"Designator\"\n      ],\n      \"pinInfoMap\": {\n        \"1\": {\n          \"name\": \"\",\n          \"number\": \"1\",\n          \"net\": \"ANT_A\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        },\n        \"2\": {\n          \"name\": \"\",\n          \"number\": \"2\",\n          \"net\": \"ANT_B\",\n          \"pinClass\": \"\",\n          \"pinDifferentialPairClass\": \"\"\n        }\n      },\n      \"altLibs\": {}\n    }\n  },\n  \"designRule\": {\n    \"trackPhysics\": {\n      \"copperThickness1oz\": {\n        \"name\": \"copperThickness1oz\",\n        \"isDefault\": true,\n        \"unit\": \"mm\",\n        \"strokeValue\": {\n          \"1\": {\n            \"default\": 0.254,\n            \"min\": 0.127,\n            \"max\": 2.54\n          }\n        }\n      },\n      \"copperThickness2oz\": {\n        \"name\": \"copperThickness2oz\",\n        \"isDefault\": false,\n        \"unit\": \"mm\",\n        \"strokeValue\": {\n          \"1\": {\n            \"default\": 0.254,\n            \"min\": 0.20299934,\n            \"max\": 2.54\n          }\n        }\n      }\n    },\n    \"netRule\": {\n      \"ANT_A\": {\n        \"net\": \"ANT_A\",\n        \"ruleMap\": {\n          \"TrackPhysics\": \"\"\n        }\n      },\n      \"ANT_B\": {\n        \"net\": \"ANT_B\",\n        \"ruleMap\": {\n          \"TrackPhysics\": \"\"\n        }\n      },\n      \"EH_OUT\": {\n        \"net\": \"EH_OUT\",\n        \"ruleMap\": {\n          \"TrackPhysics\": \"\"\n        }\n      },\n      \"GND\": {\n        \"net\": \"GND\",\n        \"ruleMap\": {\n          \"TrackPhysics\": \"\"\n        }\n      },\n      \"LED_A\": {\n        \"net\": \"LED_A\",\n        \"ruleMap\": {\n          \"TrackPhysics\": \"\"\n        }\n      }\n    }\n  },\n  \"netClass\": {},\n  \"equalLengthNetGroup\": {},\n  \"differentialPair\": {},\n  \"differentialPairGroups\": {}\n}",
+    "files": [
+      {
+        "name": "EDA-BOM-UTF16.tsv"
+      },
+      {
+        "name": "EDA-PickAndPlace-ALL-UTF16.tsv"
+      }
+    ]
+  },
+  "logs": [],
+  "durationMs": 3435
+}
